@@ -1,0 +1,29 @@
+{
+  "ollama": {
+    "host": "http://127.0.0.1:11434",
+    "model_chat": "qwen3:14b",
+    "model_batch": "qwen3:8b",
+    "think": false
+  },
+  "filters": {
+    "min_impact_factor": 10,
+    "jcr_quartiles": [
+      "Q1"
+    ],
+    "cas_zones": [
+      "1区"
+    ],
+    "require_top": false,
+    "supplement_min_if": 5,
+    "exclude_journals": [],
+    "unknown_journal_policy": "supplement",
+    "note": "main = IF>=min_impact_factor 且 JCR 在 jcr_quartiles 且 中科院大类在 cas_zones；supplement = 不满足主档但 IF>=supplement_min_if 或指标未收录；excluded = IF<supplement_min_if 或在 exclude_journals 中。指标来源：journalcompass.com（LetPub/Clarivate 2026-06 数据，中科院 2025 升级版）。"
+  },
+  "topics": [],
+  "delivery": {
+    "digest_dir": "reports",
+    "min_relevance": 3,
+    "window_days": 14,
+    "cadence": "weekly"
+  }
+}

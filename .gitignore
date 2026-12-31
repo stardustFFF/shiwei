@@ -1,0 +1,44 @@
+# 用户数据（运行时生成，含个人文献库、标注、令牌与浏览器登录态）
+/config.json
+/data/
+/reports/
+/prompts/
+/logs/
+/backups/
+/download/
+/downloads/
+data/token.txt
+data/bridge_info.json
+data/cloud_sync*.json
+edge-profile/
+window-profile/
+*.db
+*.db-shm
+*.db-wal
+bootstrap.json
+
+# 模型与本地运行时
+/models/
+/ollama/
+/venv/
+/.venv/
+
+# 构建产物
+/build/
+/dist/
+/installer/
+*.exe
+*.msi
+*.pyc
+__pycache__/
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 保留内置示例资源
+!/seed/config.json
+!/seed/data/
+!/seed/prompts/
