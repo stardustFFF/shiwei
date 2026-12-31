@@ -178,7 +178,7 @@ Section "主程序" SecMain
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\${APPNAME}" "DisplayIcon" '"$INSTDIR\Shiwei.exe"'
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\${APPNAME}" "Publisher" "${APPPUBLISHER}"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\${APPNAME}" "DisplayVersion" "${APPVER}"
-  ; 快捷方式统一带「（独立版）」后缀，避免覆盖自用版 LitAssistant 的桌面「拾微.lnk」与开始菜单「拾微 文献助手」
+  ; 快捷方式统一带「（独立版）」后缀，避免与同机其他版本冲突
   CreateDirectory "$SMPROGRAMS\${APPZH}（独立版）"
   CreateShortcut "$SMPROGRAMS\${APPZH}（独立版）\${APPZH}（独立版）.lnk" "$INSTDIR\Shiwei.exe" "" "$INSTDIR\Shiwei.exe" 0
   CreateShortcut "$SMPROGRAMS\${APPZH}（独立版）\重置界面配置并启动（独立版）.lnk" "$INSTDIR\Shiwei.exe" "--reset-profile" "$INSTDIR\Shiwei.exe" 0

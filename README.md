@@ -6,6 +6,20 @@
 
 > 数据默认保存在本机，不依赖云端服务；无需配置 AI 模型即可完成收集、阅读、标注与非 AI 翻译。
 
+## 安装（Windows）
+
+从 [Releases](https://github.com/stardustFFF/shiwei/releases) 下载 `v1.5.2` 的发布资产：
+
+| 资产 | 说明 |
+|---|---|
+| `Shiwei-Setup-1.5.2.exe` | 用户级 NSIS 安装包（约 16 MB），无需管理员权限，默认安装到 `%LOCALAPPDATA%\Shiwei`，创建桌面与开始菜单快捷方式；卸载默认保留用户数据 |
+| `Shiwei-1.5.2-portable-win64.zip` | 免安装便携版（约 21 MB），解压后运行 `Shiwei\Shiwei.exe` |
+| `SHA256SUMS.txt` | 上述两个资产的 SHA-256 校验值 |
+
+静默安装参数：`/S`（静默）、`/CLEARDATA`（清空旧数据）；静默卸载参数：`/S /DELETEUSERDATA`（同时删除用户数据）。默认卸载与覆盖安装均保留原有课题、文献库、简报与标注。
+
+首次启动会弹出五步向导，配置数据目录、课题、AI 模型、云同步与 Zotero；不配置 AI 也可直接使用。
+
 ## 核心功能
 
 - **课题驱动的文献流水线**：在界面或 `config.json` 中定义主课题与补充课题（PubMed 检索式、时间窗口、结果上限），按影响因子 / JCR 分区 / 中科院分区自动分为主要解读、补充阅读、低相关三档。
